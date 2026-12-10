@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Windows11/OneDrive/semester5/AI/Dota2_Project/mlruns/598500411379807287/4fbbeaee70c24627a78c95175004d4c9/artifacts
+end_time: 1795548351988
+entry_point_name: ''
+experiment_id: '598500411379807287'
+lifecycle_stage: active
+run_id: 4fbbeaee70c24627a78c95175004d4c9
+run_name: Tuned Hist Gradient Boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795548351918
+status: 3
+tags: []
+user_id: Windows11

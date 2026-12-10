@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Windows11/OneDrive/semester5/AI/Dota2_Project/mlruns/598500411379807287/f527366276db40018a1ba2856beeb59c/artifacts
+end_time: 1795548353268
+entry_point_name: ''
+experiment_id: '598500411379807287'
+lifecycle_stage: active
+run_id: f527366276db40018a1ba2856beeb59c
+run_name: Tuned Extra Trees
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795548352502
+status: 3
+tags: []
+user_id: Windows11

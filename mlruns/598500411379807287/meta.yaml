@@ -1,0 +1,9 @@
+artifact_location: file:C:/Users/Windows11/OneDrive/semester5/AI/Dota2_Project/mlruns/598500411379807287
+creation_time: 1795548351247
+effective_trace_archival_retention: null
+experiment_id: '598500411379807287'
+last_update_time: 1795548351247
+lifecycle_stage: active
+name: Dota2 Model Experiments
+trace_location: null
+workspace: default

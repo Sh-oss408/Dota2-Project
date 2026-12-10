@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Windows11/OneDrive/semester5/AI/Dota2_Project/mlruns/598500411379807287/36beb6165c234221b10c3d7962b026ef/artifacts
+end_time: 1795548353327
+entry_point_name: ''
+experiment_id: '598500411379807287'
+lifecycle_stage: active
+run_id: 36beb6165c234221b10c3d7962b026ef
+run_name: Final Test Evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795548353275
+status: 3
+tags: []
+user_id: Windows11

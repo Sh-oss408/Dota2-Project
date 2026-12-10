@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/Windows11/OneDrive/semester5/AI/Dota2_Project/mlruns/598500411379807287/33b332a18e10495ebc87db6cb70a7ee2/artifacts
+end_time: 1795548351551
+entry_point_name: ''
+experiment_id: '598500411379807287'
+lifecycle_stage: active
+run_id: 33b332a18e10495ebc87db6cb70a7ee2
+run_name: Decision Tree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795548351483
+status: 3
+tags: []
+user_id: Windows11
