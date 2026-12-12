@@ -1,14 +1,8 @@
+﻿venv/
+.venv/
+env/
 __pycache__/
 *.pyc
-*.pyo
-.env
-.venv/
-venv/
-env/
 db.sqlite3
 mlruns/
-.vscode/
-.idea/
 .DS_Store
-staticfiles/data/dota2Train.csv
-data/dota2Test.csv
