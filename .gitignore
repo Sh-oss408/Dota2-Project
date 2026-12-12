@@ -1,22 +1,14 @@
-# Virtual environment
+__pycache__/
+*.pyc
+*.pyo
+.env
 .venv/
 venv/
 env/
-
-# Python
-__pycache__/
-*.py[cod]
-*.pkl
-*.joblib
-*.h5
-.ipynb_checkpoints/
-
-# Data (optional – keep if you want to include processed data)
-# data/raw/
-# data/processed/
-
-# IDE / OS
+db.sqlite3
+mlruns/
 .vscode/
 .idea/
 .DS_Store
-Thumbs.db
+staticfiles/data/dota2Train.csv
+data/dota2Test.csv
